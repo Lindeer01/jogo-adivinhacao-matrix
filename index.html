@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo De Adivinhação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+        <canvas id="matrix"></canvas>
+
+        <div class="container">
+               
+            <h1>Jogo de Adivinhação</h1>
+
+                <p class="descricao">
+                    Adivinhe o número entre 1 e 100.<br>
+                    Você tem 10 tentativas.
+                </p>
+
+            <div class="input-area">
+                <input type="number" id="palpite" min="1" max="100" placeholder="Digite um número">
+                <button id="btnChutar">Chutar</button>
+                <button id="btnReiniciar" class="reiniciar">Reiniciar</button>
+            </div>
+
+                <p id="mensagem"></p>
+                <p id="tentativas"></p>
+
+            <div class="historico">
+                <h3>📊 Histórico de Tentativas</h3>
+                <ul id="listaTentativas"></ul>
+            </div>
+                    <div class="barra-container">
+                        <div id="barraProgresso"></div>
+                    </div>
+        </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
